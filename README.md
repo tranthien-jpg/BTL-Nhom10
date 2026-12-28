@@ -7,6 +7,7 @@ Tên đề tài:
 ## Thành viên và vai trò
 
 | STT | Họ và tên | MSSV | Mã vai trò | Vai trò |
+|---:|---|---|:---:|---|
 | 1 | Lê Ngọc Tú | 25A1001D0359 | YC | Phân tích yêu cầu |
 | 2 | Trần Thế Thiên | 25A1001D0333 | KT | Kiến trúc sư trưởng |
 | 3 | Hoàng Minh Quang | 25A1001D0301 | CN | Phân tích chức năng |
